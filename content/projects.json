@@ -1,0 +1,236 @@
+[
+  {
+    "id": 1,
+    "book_id": "branding",
+    "title": "Kopi Nusantara Brand Kit",
+    "description": "Identitas visual lengkap untuk kedai kopi lokal dengan palet earthy dan tipografi modern.",
+    "tools_used": ["Canva Pro", "Brand Kit", "Custom Font"],
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800&h=600&fit=crop",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "book_id": "branding",
+    "title": "Toko Roti Manis Logo",
+    "description": "Logo playful untuk bakery dengan elemen hand-drawn dan warna pastel hangat.",
+    "tools_used": ["Canva Pro", "Elements", "Text Effects"],
+    "image": "https://images.unsplash.com/photo-1517433670267-08bbd4be890f?w=800&h=600&fit=crop",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "book_id": "branding",
+    "title": "Studio Yoga Harmony",
+    "description": "Branding minimalis dengan nuansa zen, menggunakan gradien lembut dan tipografi clean.",
+    "tools_used": ["Canva Pro", "Gradients", "Brand Kit"],
+    "image": "https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=800&h=600&fit=crop",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "book_id": "branding",
+    "title": "Pet Shop Pawfect",
+    "description": "Identitas brand ceria untuk toko hewan dengan maskot kucing dan palet warna cerah.",
+    "tools_used": ["Canva Pro", "Illustrations", "Custom Graphics"],
+    "image": "https://images.unsplash.com/photo-1574158622682-e40e69bb8f2c?w=800&h=600&fit=crop",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "book_id": "social-media",
+    "title": "Feed Instagram Skincare",
+    "description": "Grid Instagram aesthetic untuk brand skincare lokal dengan tema clean dan soft pink.",
+    "tools_used": ["Canva Pro", "Grid Layout", "Color Palette"],
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800&h=600&fit=crop",
+    "order": 1
+  },
+  {
+    "id": 6,
+    "book_id": "social-media",
+    "title": "Story Highlight Covers",
+    "description": "Set ikon highlight Instagram dengan style line-art minimalis dan konsisten.",
+    "tools_used": ["Canva Pro", "Icons", "Frames"],
+    "image": "https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800&h=600&fit=crop",
+    "order": 2
+  },
+  {
+    "id": 7,
+    "book_id": "social-media",
+    "title": "Carousel Edukasi Finansial",
+    "description": "Konten carousel informatif tentang tips keuangan dengan infografis menarik.",
+    "tools_used": ["Canva Pro", "Charts", "Infographics"],
+    "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=600&fit=crop",
+    "order": 3
+  },
+  {
+    "id": 8,
+    "book_id": "social-media",
+    "title": "Promo Ramadan Series",
+    "description": "Seri konten Ramadan untuk F&B brand dengan ornamen islami modern.",
+    "tools_used": ["Canva Pro", "Elements", "Animations"],
+    "image": "https://images.unsplash.com/photo-1564121211835-e88c852648ab?w=800&h=600&fit=crop",
+    "order": 4
+  },
+  {
+    "id": 9,
+    "book_id": "poster",
+    "title": "Festival Musik Indie",
+    "description": "Poster event musik dengan gaya retro-modern, tipografi bold, dan warna vibrant.",
+    "tools_used": ["Canva Pro", "Text Effects", "Shapes"],
+    "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800&h=600&fit=crop",
+    "order": 1
+  },
+  {
+    "id": 10,
+    "book_id": "poster",
+    "title": "Workshop Fotografi",
+    "description": "Flyer workshop dengan layout grid foto dan informasi yang jelas terbaca.",
+    "tools_used": ["Canva Pro", "Grids", "Photo Frames"],
+    "image": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?w=800&h=600&fit=crop",
+    "order": 2
+  },
+  {
+    "id": 11,
+    "book_id": "poster",
+    "title": "Bazar UMKM Lokal",
+    "description": "Poster event bazar dengan ilustrasi hand-drawn dan nuansa lokal yang kuat.",
+    "tools_used": ["Canva Pro", "Illustrations", "Hand-drawn Elements"],
+    "image": "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=600&fit=crop",
+    "order": 3
+  },
+  {
+    "id": 12,
+    "book_id": "presentation",
+    "title": "Pitch Deck Startup Edu",
+    "description": "Presentasi pitch deck untuk startup edukasi dengan data visualization yang clean.",
+    "tools_used": ["Canva Pro", "Charts", "Presentation Templates"],
+    "image": "https://images.unsplash.com/photo-1531482615713-2afd69097998?w=800&h=600&fit=crop",
+    "order": 1
+  },
+  {
+    "id": 13,
+    "book_id": "presentation",
+    "title": "Company Profile Kreatif",
+    "description": "Company profile modern dengan layout asimetris dan foto berkualitas tinggi.",
+    "tools_used": ["Canva Pro", "Layouts", "Photo Editing"],
+    "image": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop",
+    "order": 2
+  },
+  {
+    "id": 14,
+    "book_id": "presentation",
+    "title": "Proposal Event Organizer",
+    "description": "Template proposal profesional dengan branding konsisten dan struktur rapi.",
+    "tools_used": ["Canva Pro", "Brand Kit", "Tables"],
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&h=600&fit=crop",
+    "order": 3
+  },
+  {
+    "id": 15,
+    "book_id": "video",
+    "title": "Intro YouTube Channel",
+    "description": "Animasi intro 5 detik untuk channel YouTube dengan motion graphics dinamis.",
+    "tools_used": ["Canva Pro", "Animations", "Video Editor"],
+    "image": "https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=800&h=600&fit=crop",
+    "order": 1
+  },
+  {
+    "id": 16,
+    "book_id": "video",
+    "title": "Reels Promo Produk",
+    "description": "Template video reels untuk promosi produk dengan transisi smooth dan teks animasi.",
+    "tools_used": ["Canva Pro", "Video Trimmer", "Text Animations"],
+    "image": "https://images.unsplash.com/photo-1536240478700-b869070f9279?w=800&h=600&fit=crop",
+    "order": 2
+  },
+  {
+    "id": 17,
+    "book_id": "video",
+    "title": "Tutorial Singkat Canva",
+    "description": "Video tutorial 60 detik cara pakai fitur Canva dengan screen recording dan overlay.",
+    "tools_used": ["Canva Pro", "Screen Recording", "Overlays"],
+    "image": "https://images.unsplash.com/photo-1516321497487-e288fb19713f?w=800&h=600&fit=crop",
+    "order": 3
+  },
+  {
+    "id": 18,
+    "book_id": "website",
+    "title": "Landing Page UMKM",
+    "description": "One-page website untuk UMKM kuliner dengan hero section menarik dan CTA jelas.",
+    "tools_used": ["Canva Pro", "Website Builder", "Forms"],
+    "image": "https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&h=600&fit=crop",
+    "order": 1
+  },
+  {
+    "id": 19,
+    "book_id": "website",
+    "title": "Portfolio Fotografer",
+    "description": "Website portfolio minimalis untuk fotografer dengan galeri grid dan lightbox.",
+    "tools_used": ["Canva Pro", "Website Builder", "Photo Grids"],
+    "image": "https://images.unsplash.com/photo-1542038784456-1ea8e935640e?w=800&h=600&fit=crop",
+    "order": 2
+  },
+  {
+    "id": 20,
+    "book_id": "website",
+    "title": "Undangan Digital Nikah",
+    "description": "Website undangan pernikahan dengan countdown, galeri foto, dan RSVP form.",
+    "tools_used": ["Canva Pro", "Website Builder", "Animations"],
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=800&h=600&fit=crop",
+    "order": 3
+  },
+  {
+    "id": 21,
+    "book_id": "docs",
+    "title": "Ebook Panduan Bisnis",
+    "description": "Ebook 20 halaman tentang memulai bisnis online dengan layout profesional.",
+    "tools_used": ["Canva Pro", "Docs", "Infographics"],
+    "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&h=600&fit=crop",
+    "order": 1
+  },
+  {
+    "id": 22,
+    "book_id": "docs",
+    "title": "Media Kit Influencer",
+    "description": "Dokumen media kit lengkap dengan statistik, rate card, dan portofolio kolaborasi.",
+    "tools_used": ["Canva Pro", "Docs", "Charts"],
+    "image": "https://images.unsplash.com/photo-1611162618071-b39a2ec055fb?w=800&h=600&fit=crop",
+    "order": 2
+  },
+  {
+    "id": 23,
+    "book_id": "docs",
+    "title": "Worksheet Produktivitas",
+    "description": "Template worksheet harian dan mingguan dengan desain clean dan printable.",
+    "tools_used": ["Canva Pro", "Docs", "Tables"],
+    "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&h=600&fit=crop",
+    "order": 3
+  },
+  {
+    "id": 24,
+    "book_id": "whiteboard",
+    "title": "Brosur Klinik Gigi",
+    "description": "Brosur tri-fold untuk klinik gigi dengan layout informatif dan warna calming.",
+    "tools_used": ["Canva Pro", "Brochures", "Photo Frames"],
+    "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=800&h=600&fit=crop",
+    "order": 1
+  },
+  {
+    "id": 25,
+    "book_id": "whiteboard",
+    "title": "Brosur Travel Wisata",
+    "description": "Brosur paket wisata dengan foto destinasi menarik dan pricing table yang rapi.",
+    "tools_used": ["Canva Pro", "Brochures", "Tables"],
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&h=600&fit=crop",
+    "order": 2
+  },
+  {
+    "id": 26,
+    "book_id": "whiteboard",
+    "title": "Brosur Menu Restoran",
+    "description": "Brosur menu restoran dengan food photography dan tipografi elegan.",
+    "tools_used": ["Canva Pro", "Brochures", "Layouts"],
+    "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&h=600&fit=crop",
+    "order": 3
+  }
+]

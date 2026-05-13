@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Reference/branding files (not needed in repo)
+/Canva Branding/
+/referensi-canva-launches/

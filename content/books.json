@@ -1,0 +1,82 @@
+[
+  {
+    "id": "branding",
+    "title": "Branding & Logo",
+    "cover_style": {
+      "background": "#992BFF",
+      "pattern": "geometric",
+      "illustration": null
+    },
+    "order": 1
+  },
+  {
+    "id": "social-media",
+    "title": "Social Media",
+    "cover_style": {
+      "background": "#E950F7",
+      "pattern": "triangles",
+      "illustration": null
+    },
+    "order": 2
+  },
+  {
+    "id": "poster",
+    "title": "Poster & Flyer",
+    "cover_style": {
+      "background": "#FF3B4B",
+      "pattern": "speckled",
+      "illustration": null
+    },
+    "order": 3
+  },
+  {
+    "id": "presentation",
+    "title": "Presentasi",
+    "cover_style": {
+      "background": "#138EFF",
+      "pattern": "stripes",
+      "illustration": null
+    },
+    "order": 4
+  },
+  {
+    "id": "video",
+    "title": "Video",
+    "cover_style": {
+      "background": "#4A53FA",
+      "pattern": "geometric",
+      "illustration": null
+    },
+    "order": 5
+  },
+  {
+    "id": "website",
+    "title": "Website",
+    "cover_style": {
+      "background": "#5334EB",
+      "pattern": "stripes",
+      "illustration": null
+    },
+    "order": 6
+  },
+  {
+    "id": "docs",
+    "title": "Dokumen",
+    "cover_style": {
+      "background": "#0BA84A",
+      "pattern": "triangles",
+      "illustration": null
+    },
+    "order": 7
+  },
+  {
+    "id": "whiteboard",
+    "title": "Brosur",
+    "cover_style": {
+      "background": "#FF6105",
+      "pattern": "speckled",
+      "illustration": null
+    },
+    "order": 8
+  }
+]

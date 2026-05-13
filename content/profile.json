@@ -1,0 +1,12 @@
+{
+  "store_name": "made by Canva",
+  "subtitle": "Hasya Portofolio",
+  "owner": "Hasya",
+  "tagline": "Desainer Canva yang bikin visual kamu bercerita",
+  "bio": "Halo! Aku Hasya, desainer grafis yang passionate bikin konten visual menarik pakai Canva. Dari poster, feed Instagram, sampai branding kit — semua aku kerjakan dengan cinta dan detail.",
+  "foto_profil": "/images/profile/hasya.webp",
+  "kontak": {
+    "whatsapp_url": "https://api.whatsapp.com/send?phone=6282175274118&text=~haloo...%20mas%20Hasya%2C%20aku%20dari%20web%20portofolio%20mau%20tanya",
+    "email": "hasya@email.com"
+  }
+}

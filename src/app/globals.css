@@ -1,26 +1,145 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  /* Canva Core Brand Colors */
+  --color-background: #FFFFFF;
+  --color-surface: #F8F9F9;
+  --color-surface-light: #EDF0F2;
+  --color-foreground: #0E1318;
+  --color-muted: #6b7280;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  /* Canva Gradient Colors */
+  --color-canva-turquoise: #00C4CC;
+  --color-canva-blend-blue: #5A32FA;
+  --color-canva-purple: #7D2AE8;
+
+  /* Canva Secondary */
+  --color-green: #21A663;
+  --color-turq: #0FB8CE;
+  --color-blue: #597CFF;
+  --color-purple: #A548FF;
+  --color-violet: #D269E6;
+  --color-red: #FF877D;
+  --color-pink: #FFA5F0;
+  --color-yellow: #FFD200;
+
+  /* Canva Light tints */
+  --color-light-green: #D2FFE6;
+  --color-light-turq: #B4F0F0;
+  --color-light-blue: #B4D7FF;
+  --color-light-purple: #E1C3FF;
+  --color-light-violet: #F0CDFF;
+  --color-light-red: #FFD7DC;
+  --color-light-pink: #FFE6FF;
+  --color-light-yellow: #FFFACD;
+
+  /* Canva Neutrals */
+  --color-dark-gray: #293039;
+  --color-gray: #EDF0F2;
+  --color-light-gray: #F8F9F9;
+  --color-white: #FFFFFF;
+
+  /* Semantic aliases */
+  --color-accent: #00C4CC;
+  --color-accent-hover: #0FB8CE;
+  --color-text-dark: #0E1318;
+
+  /* Fonts */
+  --font-sans: var(--font-canva-sans);
+  --font-serif: var(--font-canva-sans);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Perspective container for 3D transforms */
+.perspective-container {
+  perspective: 1500px;
+  perspective-origin: 50% 50%;
+}
+
+/* Book shadow - Canva-style soft multi-layer */
+.book-shadow {
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.35),
+    0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* Page shadow for fan-out - Canva card style */
+.page-shadow {
+  box-shadow:
+    0 6px 20px rgba(0, 0, 0, 0.15),
+    0 1px 3px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(57, 76, 96, 0.15);
+}
+
+/* Canva-style card hover */
+.card-hover {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.card-hover:hover {
+  box-shadow: 2px 6px 30px 0 rgba(0, 0, 0, 0.15);
+}
+
+/* Pill badge */
+.pill-badge {
+  backdrop-filter: blur(14px);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Book cover tilts opposite direction on hover */
+.book-cover {
+  transform-style: preserve-3d;
+  transition: transform 0.4s ease;
+  z-index: 9;
+}
+
+.group:hover .book-cover {
+  transform: translate(-4px, -3px) rotate(-3deg);
+}
+
+/* Papers fan out - stacked cards offset to bottom-right */
+.book-page-1 {
+  transition: transform 0.35s ease 0.02s;
+  z-index: 8;
+}
+
+.group:hover .book-page-1 {
+  transform: translate(-1px, -1px) rotate(-1deg);
+}
+
+.book-page-2 {
+  transition: transform 0.4s ease 0.07s;
+  z-index: 7;
+}
+
+.group:hover .book-page-2 {
+  transform: translate(8px, 5px) rotate(2deg);
+}
+
+.book-page-3 {
+  transition: transform 0.45s ease 0.12s;
+  z-index: 6;
+}
+
+.group:hover .book-page-3 {
+  transform: translate(16px, 10px) rotate(4.5deg);
 }
